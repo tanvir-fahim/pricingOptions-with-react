@@ -5,7 +5,7 @@ import DaisyPricingCard from '../DaisyPricingCard/DaisyPricingCard';
 const PricingOptions = ({pricingPromise}) => {
 
     const pricingData = use(pricingPromise);
-    console.log(pricingData);
+    // console.log(pricingData);
 
 
     return (
