@@ -10,17 +10,14 @@
       "5GB cloud storage",
       "Single user access",
       "Community support",
-      "Limited customization",
-      "Standard performance",
-      "Weekly backups",
-      "Access on mobile and web",
-      "Basic security features"
+      "Limited customization"
     ]
   },
   {
     "id": 2,
     "name": "Standard",
     "price": "$19/month",
+    "popular": true,
     "description": "Best for growing users and small teams.",
     "features": [
       "All Basic features",
@@ -30,11 +27,7 @@
       "Advanced analytics dashboard",
       "Custom themes",
       "Faster performance",
-      "Daily backups",
-      "API access",
-      "Integration with third-party apps",
-      "Enhanced security features",
-      "Multi-device sync"
+      "Daily backups"
     ]
   },
   {
@@ -52,11 +45,7 @@
       "Highest performance tier",
       "Real-time backups",
       "Advanced API access",
-      "Full customization options",
-      "Enterprise-grade security",
-      "Team collaboration tools",
-      "Role-based access control",
-      "Dedicated account manager"
+      "Full customization options"
     ]
   }
 ]
